@@ -1,0 +1,7 @@
+# 构建产物，由 Release 工作流生成
+dist/
+*.zip
+
+# Python 缓存
+__pycache__/
+*.pyc

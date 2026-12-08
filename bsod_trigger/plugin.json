@@ -1,0 +1,21 @@
+{
+  "id": "bsod_trigger",
+  "name": "手动蓝屏",
+  "summary": "用微软官方 NotMyFault 主动触发一次内核崩溃用于测试。触发前先关掉崩溃转储和自恢复策略，重启后还原原始设置，不留转储文件和驱动残留。",
+  "version": "0.1.0",
+  "versionCode": 1,
+  "author": {
+    "name": "SR",
+    "url": "https://github.com/OneDragon-Anything"
+  },
+  "homepage": "https://github.com/OneDragon-Anything/ZenlessZoneZero-OneDragon",
+  "risk": [
+    "process",
+    "filesystem"
+  ],
+  "compatibility": {
+    "minAppVersion": "2.0.0",
+    "minCoreApiVersion": 1,
+    "python": ">=3.11"
+  }
+}
